@@ -1,0 +1,6 @@
+{
+  "base_url": "http://118.25.176.81:11434/v1",
+  "api_key": "",
+  "text_models": ["qwen3.8-27b-256k:latest"],
+  "image_models": []
+}
